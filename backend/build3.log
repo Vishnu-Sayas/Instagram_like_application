@@ -1,0 +1,146 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.instagram:backend >------------------------
+[INFO] Building Instagram Clone Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\vishnu sayas\OneDrive\Desktop\InstaPracticeClone\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 35 source files with javac [debug release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[102,16] no suitable constructor found for ApiResponse(boolean,liked ? "R[...]iked",boolean)
+    constructor com.instagram.backend.dto.ApiResponse.ApiResponse() is not applicable
+      (actual and formal argument lists differ in length)
+    constructor com.instagram.backend.dto.ApiResponse.ApiResponse(boolean,java.lang.String) is not applicable
+      (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[37,16] no suitable constructor found for AuthResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean)
+    constructor com.instagram.backend.dto.AuthResponse.AuthResponse() is not applicable
+      (actual and formal argument lists differ in length)
+    constructor com.instagram.backend.dto.AuthResponse.AuthResponse(java.lang.String,com.instagram.backend.dto.UserResponse) is not applicable
+      (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[54,16] no suitable constructor found for AuthResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean)
+    constructor com.instagram.backend.dto.AuthResponse.AuthResponse() is not applicable
+      (actual and formal argument lists differ in length)
+    constructor com.instagram.backend.dto.AuthResponse.AuthResponse(java.lang.String,com.instagram.backend.dto.UserResponse) is not applicable
+      (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[127,16] no suitable constructor found for ApiResponse(boolean,liked ? "P[...]iked",boolean)
+    constructor com.instagram.backend.dto.ApiResponse.ApiResponse() is not applicable
+      (actual and formal argument lists differ in length)
+    constructor com.instagram.backend.dto.ApiResponse.ApiResponse(boolean,java.lang.String) is not applicable
+      (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/exception/GlobalExceptionHandler.java:[44,23] no suitable constructor found for ApiResponse(boolean,java.lang.String,java.util.Map<java.lang.String,java.lang.String>)
+    constructor com.instagram.backend.dto.ApiResponse.ApiResponse() is not applicable
+      (actual and formal argument lists differ in length)
+    constructor com.instagram.backend.dto.ApiResponse.ApiResponse(boolean,java.lang.String) is not applicable
+      (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[44,32] cannot find symbol
+  symbol:   method isPrivate()
+  location: variable request of type com.instagram.backend.dto.ProfileUpdateRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[45,20] cannot find symbol
+  symbol:   method getInterests()
+  location: variable request of type com.instagram.backend.dto.ProfileUpdateRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[45,70] cannot find symbol
+  symbol:   method getInterests()
+  location: variable request of type com.instagram.backend.dto.ProfileUpdateRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[125,12] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[129,12] cannot find symbol
+  symbol:   method setWebsite(java.lang.String)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[130,12] cannot find symbol
+  symbol:   method setPrivate(boolean)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[131,12] cannot find symbol
+  symbol:   method setVerified(boolean)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[134,12] cannot find symbol
+  symbol:   method setPostsCount(long)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[135,12] cannot find symbol
+  symbol:   method setFollowing(boolean)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[136,12] cannot find symbol
+  symbol:   method setInterests(java.util.List<java.lang.String>)
+  location: variable res of type com.instagram.backend.dto.UserResponse
+[INFO] 15 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.212 s
+[INFO] Finished at: 2026-04-08T12:23:48+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[102,16] no suitable constructor found for ApiResponse(boolean,liked ? "R[...]iked",boolean)
+[ERROR]     constructor com.instagram.backend.dto.ApiResponse.ApiResponse() is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR]     constructor com.instagram.backend.dto.ApiResponse.ApiResponse(boolean,java.lang.String) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[37,16] no suitable constructor found for AuthResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean)
+[ERROR]     constructor com.instagram.backend.dto.AuthResponse.AuthResponse() is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR]     constructor com.instagram.backend.dto.AuthResponse.AuthResponse(java.lang.String,com.instagram.backend.dto.UserResponse) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[54,16] no suitable constructor found for AuthResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean)
+[ERROR]     constructor com.instagram.backend.dto.AuthResponse.AuthResponse() is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR]     constructor com.instagram.backend.dto.AuthResponse.AuthResponse(java.lang.String,com.instagram.backend.dto.UserResponse) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[127,16] no suitable constructor found for ApiResponse(boolean,liked ? "P[...]iked",boolean)
+[ERROR]     constructor com.instagram.backend.dto.ApiResponse.ApiResponse() is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR]     constructor com.instagram.backend.dto.ApiResponse.ApiResponse(boolean,java.lang.String) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/exception/GlobalExceptionHandler.java:[44,23] no suitable constructor found for ApiResponse(boolean,java.lang.String,java.util.Map<java.lang.String,java.lang.String>)
+[ERROR]     constructor com.instagram.backend.dto.ApiResponse.ApiResponse() is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR]     constructor com.instagram.backend.dto.ApiResponse.ApiResponse(boolean,java.lang.String) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[44,32] cannot find symbol
+[ERROR]   symbol:   method isPrivate()
+[ERROR]   location: variable request of type com.instagram.backend.dto.ProfileUpdateRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[45,20] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable request of type com.instagram.backend.dto.ProfileUpdateRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[45,70] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable request of type com.instagram.backend.dto.ProfileUpdateRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[125,12] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[129,12] cannot find symbol
+[ERROR]   symbol:   method setWebsite(java.lang.String)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[130,12] cannot find symbol
+[ERROR]   symbol:   method setPrivate(boolean)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[131,12] cannot find symbol
+[ERROR]   symbol:   method setVerified(boolean)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[134,12] cannot find symbol
+[ERROR]   symbol:   method setPostsCount(long)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[135,12] cannot find symbol
+[ERROR]   symbol:   method setFollowing(boolean)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/UserService.java:[136,12] cannot find symbol
+[ERROR]   symbol:   method setInterests(java.util.List<java.lang.String>)
+[ERROR]   location: variable res of type com.instagram.backend.dto.UserResponse
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

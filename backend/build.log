@@ -1,0 +1,642 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.instagram:backend >------------------------
+[INFO] Building Instagram Clone Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\vishnu sayas\OneDrive\Desktop\InstaPracticeClone\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 35 source files with javac [debug release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[33,28] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[34,30] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[35,36] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[36,13] cannot find symbol
+  symbol:   method setCaption(java.lang.String)
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[37,13] cannot find symbol
+  symbol:   method setVideoUrl(java.lang.String)
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[38,13] cannot find symbol
+  symbol:   method setAudioName(java.lang.String)
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[46,13] cannot find symbol
+  symbol:   method setTags(java.util.List<java.lang.String>)
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[55,17] cannot find symbol
+  symbol:   method getInterests()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[55,49] cannot find symbol
+  symbol:   method getInterests()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[56,94] cannot find symbol
+  symbol:   method getInterests()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[71,31] cannot find symbol
+  symbol:   method getViewCount()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[81,18] cannot find symbol
+  symbol:   method getUserId()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[81,42] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[85,43] cannot find symbol
+  symbol:   method getVideoUrl()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[95,29] cannot find symbol
+  symbol:   method getLikes()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[95,54] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[97,17] cannot find symbol
+  symbol:   method getLikes()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[97,40] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[99,17] cannot find symbol
+  symbol:   method getLikes()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[99,37] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[102,16] constructor ApiResponse in class com.instagram.backend.dto.ApiResponse cannot be applied to given types;
+  required: boolean,java.lang.String
+  found:    boolean,liked ? "R[...]iked",boolean
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[112,16] cannot find symbol
+  symbol:   method setId(java.lang.String)
+  location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[113,31] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[114,33] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[115,39] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[116,16] cannot find symbol
+  symbol:   method setText(java.lang.String)
+  location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[118,13] cannot find symbol
+  symbol:   method getComments()
+  location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[23,52] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[26,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[30,33] cannot find symbol
+  symbol:   method getFullName()
+  location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[31,33] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[32,30] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[33,56] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[34,13] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[36,51] cannot find symbol
+  symbol:   method getUsername()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,91] cannot find symbol
+  symbol:   method isPrivate()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,61] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,40] cannot find symbol
+  symbol:   method getFullName()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,22] cannot find symbol
+  symbol:   method getEmail()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[37,60] cannot find symbol
+  symbol:   method getUsername()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[37,45] cannot find symbol
+  symbol:   method getId()
+  location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[43,58] cannot find symbol
+  symbol:   method getUsernameOrEmail()
+  location: variable request of type com.instagram.backend.dto.LoginRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[44,61] cannot find symbol
+  symbol:   method getUsernameOrEmail()
+  location: variable request of type com.instagram.backend.dto.LoginRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[48,65] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[48,88] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.instagram.backend.dto.LoginRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[53,50] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,87] cannot find symbol
+  symbol:   method isPrivate()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,58] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,38] cannot find symbol
+  symbol:   method getFullName()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,21] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[54,58] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[54,44] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/security/UserDetailsServiceImpl.java:[24,21] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/security/UserDetailsServiceImpl.java:[25,21] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/security/UserDetailsServiceImpl.java:[26,84] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[47,28] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[48,30] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[49,36] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[50,13] cannot find symbol
+  symbol:   method setCaption(java.lang.String)
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[51,13] cannot find symbol
+  symbol:   method setMediaUrls(java.util.List<java.lang.String>)
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[52,13] cannot find symbol
+  symbol:   method setMediaType(java.lang.String)
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[53,13] cannot find symbol
+  symbol:   method setLocation(java.lang.String)
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[61,13] cannot find symbol
+  symbol:   method setTags(java.util.List<java.lang.String>)
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[70,58] cannot find symbol
+  symbol:   method getFollowing()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[71,31] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[80,17] cannot find symbol
+  symbol:   method getInterests()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[80,49] cannot find symbol
+  symbol:   method getInterests()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[81,112] cannot find symbol
+  symbol:   method getInterests()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[103,18] cannot find symbol
+  symbol:   method getUserId()
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[103,42] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[108,31] cannot find symbol
+  symbol:   method getMediaUrls()
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[120,29] cannot find symbol
+  symbol:   method getLikes()
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[120,54] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[122,17] cannot find symbol
+  symbol:   method getLikes()
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[122,40] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[124,17] cannot find symbol
+  symbol:   method getLikes()
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[124,37] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[127,16] constructor ApiResponse in class com.instagram.backend.dto.ApiResponse cannot be applied to given types;
+  required: boolean,java.lang.String
+  found:    boolean,liked ? "P[...]iked",boolean
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[136,16] cannot find symbol
+  symbol:   method setId(java.lang.String)
+  location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[137,31] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[138,33] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[139,39] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[140,16] cannot find symbol
+  symbol:   method setText(java.lang.String)
+  location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[142,13] cannot find symbol
+  symbol:   method getComments()
+  location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/exception/GlobalExceptionHandler.java:[44,23] constructor ApiResponse in class com.instagram.backend.dto.ApiResponse cannot be applied to given types;
+  required: boolean,java.lang.String
+  found:    boolean,java.lang.String,java.util.Map<java.lang.String,java.lang.String>
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[38,29] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[39,31] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[40,37] cannot find symbol
+  symbol:   method getProfilePictureUrl()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[41,14] cannot find symbol
+  symbol:   method setMediaUrl(java.lang.String)
+  location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[42,14] cannot find symbol
+  symbol:   method setMediaType(java.lang.String)
+  location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[43,14] cannot find symbol
+  symbol:   method setText(java.lang.String)
+  location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[52,58] cannot find symbol
+  symbol:   method getFollowing()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[53,31] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[64,19] cannot find symbol
+  symbol:   method getViewers()
+  location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[64,46] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[65,18] cannot find symbol
+  symbol:   method getViewers()
+  location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[65,40] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[76,19] cannot find symbol
+  symbol:   method getUserId()
+  location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[76,43] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[80,18] cannot find symbol
+  symbol:   method getMediaUrl()
+  location: variable story of type com.instagram.backend.model.Story
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.076 s
+[INFO] Finished at: 2026-04-08T11:38:24+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[33,28] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[34,30] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[35,36] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[36,13] cannot find symbol
+[ERROR]   symbol:   method setCaption(java.lang.String)
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[37,13] cannot find symbol
+[ERROR]   symbol:   method setVideoUrl(java.lang.String)
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[38,13] cannot find symbol
+[ERROR]   symbol:   method setAudioName(java.lang.String)
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[46,13] cannot find symbol
+[ERROR]   symbol:   method setTags(java.util.List<java.lang.String>)
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[55,17] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[55,49] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[56,94] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[71,31] cannot find symbol
+[ERROR]   symbol:   method getViewCount()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[81,18] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[81,42] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[85,43] cannot find symbol
+[ERROR]   symbol:   method getVideoUrl()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[95,29] cannot find symbol
+[ERROR]   symbol:   method getLikes()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[95,54] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[97,17] cannot find symbol
+[ERROR]   symbol:   method getLikes()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[97,40] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[99,17] cannot find symbol
+[ERROR]   symbol:   method getLikes()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[99,37] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[102,16] constructor ApiResponse in class com.instagram.backend.dto.ApiResponse cannot be applied to given types;
+[ERROR]   required: boolean,java.lang.String
+[ERROR]   found:    boolean,liked ? "R[...]iked",boolean
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[112,16] cannot find symbol
+[ERROR]   symbol:   method setId(java.lang.String)
+[ERROR]   location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[113,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[114,33] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[115,39] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[116,16] cannot find symbol
+[ERROR]   symbol:   method setText(java.lang.String)
+[ERROR]   location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/ReelService.java:[118,13] cannot find symbol
+[ERROR]   symbol:   method getComments()
+[ERROR]   location: variable reel of type com.instagram.backend.model.Reel
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[23,52] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[26,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[30,33] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[31,33] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[32,30] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[33,56] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.instagram.backend.dto.RegisterRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[34,13] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[36,51] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,91] cannot find symbol
+[ERROR]   symbol:   method isPrivate()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,61] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,40] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[38,22] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[37,60] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[37,45] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable saved of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[43,58] cannot find symbol
+[ERROR]   symbol:   method getUsernameOrEmail()
+[ERROR]   location: variable request of type com.instagram.backend.dto.LoginRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[44,61] cannot find symbol
+[ERROR]   symbol:   method getUsernameOrEmail()
+[ERROR]   location: variable request of type com.instagram.backend.dto.LoginRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[48,65] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[48,88] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.instagram.backend.dto.LoginRequest
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[53,50] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,87] cannot find symbol
+[ERROR]   symbol:   method isPrivate()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,58] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,38] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[55,21] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[54,58] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/AuthService.java:[54,44] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/security/UserDetailsServiceImpl.java:[24,21] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/security/UserDetailsServiceImpl.java:[25,21] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/security/UserDetailsServiceImpl.java:[26,84] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[47,28] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[48,30] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[49,36] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[50,13] cannot find symbol
+[ERROR]   symbol:   method setCaption(java.lang.String)
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[51,13] cannot find symbol
+[ERROR]   symbol:   method setMediaUrls(java.util.List<java.lang.String>)
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[52,13] cannot find symbol
+[ERROR]   symbol:   method setMediaType(java.lang.String)
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[53,13] cannot find symbol
+[ERROR]   symbol:   method setLocation(java.lang.String)
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[61,13] cannot find symbol
+[ERROR]   symbol:   method setTags(java.util.List<java.lang.String>)
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[70,58] cannot find symbol
+[ERROR]   symbol:   method getFollowing()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[71,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[80,17] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[80,49] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[81,112] cannot find symbol
+[ERROR]   symbol:   method getInterests()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[103,18] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[103,42] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[108,31] cannot find symbol
+[ERROR]   symbol:   method getMediaUrls()
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[120,29] cannot find symbol
+[ERROR]   symbol:   method getLikes()
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[120,54] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[122,17] cannot find symbol
+[ERROR]   symbol:   method getLikes()
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[122,40] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[124,17] cannot find symbol
+[ERROR]   symbol:   method getLikes()
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[124,37] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[127,16] constructor ApiResponse in class com.instagram.backend.dto.ApiResponse cannot be applied to given types;
+[ERROR]   required: boolean,java.lang.String
+[ERROR]   found:    boolean,liked ? "P[...]iked",boolean
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[136,16] cannot find symbol
+[ERROR]   symbol:   method setId(java.lang.String)
+[ERROR]   location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[137,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[138,33] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[139,39] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[140,16] cannot find symbol
+[ERROR]   symbol:   method setText(java.lang.String)
+[ERROR]   location: variable comment of type com.instagram.backend.model.Comment
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/PostService.java:[142,13] cannot find symbol
+[ERROR]   symbol:   method getComments()
+[ERROR]   location: variable post of type com.instagram.backend.model.Post
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/exception/GlobalExceptionHandler.java:[44,23] constructor ApiResponse in class com.instagram.backend.dto.ApiResponse cannot be applied to given types;
+[ERROR]   required: boolean,java.lang.String
+[ERROR]   found:    boolean,java.lang.String,java.util.Map<java.lang.String,java.lang.String>
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[38,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[39,31] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[40,37] cannot find symbol
+[ERROR]   symbol:   method getProfilePictureUrl()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[41,14] cannot find symbol
+[ERROR]   symbol:   method setMediaUrl(java.lang.String)
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[42,14] cannot find symbol
+[ERROR]   symbol:   method setMediaType(java.lang.String)
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[43,14] cannot find symbol
+[ERROR]   symbol:   method setText(java.lang.String)
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[52,58] cannot find symbol
+[ERROR]   symbol:   method getFollowing()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[53,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[64,19] cannot find symbol
+[ERROR]   symbol:   method getViewers()
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[64,46] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[65,18] cannot find symbol
+[ERROR]   symbol:   method getViewers()
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[65,40] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[76,19] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[76,43] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.instagram.backend.model.User
+[ERROR] /C:/Users/vishnu sayas/OneDrive/Desktop/InstaPracticeClone/backend/src/main/java/com/instagram/backend/service/StoryService.java:[80,18] cannot find symbol
+[ERROR]   symbol:   method getMediaUrl()
+[ERROR]   location: variable story of type com.instagram.backend.model.Story
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
